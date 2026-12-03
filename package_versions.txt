@@ -587,7 +587,7 @@ groff-base                                                                    1.
 gsettings-desktop-schemas                                                     50.0-1ubuntu2                                 deb                         
 gstreamer1.0-gl                                                               1.28.2-1ubuntu0.3                             deb                         
 gstreamer1.0-plugins-base                                                     1.28.2-1ubuntu0.3                             deb                         
-gstreamer1.0-plugins-good                                                     1.28.2-2ubuntu0.4                             deb                         
+gstreamer1.0-plugins-good                                                     1.28.2-2ubuntu0.6                             deb                         
 gstreamer1.0-x                                                                1.28.2-1ubuntu0.3                             deb                         
 gtk-update-icon-cache                                                         4.22.4+ds-0ubuntu0.2                          deb                         
 gzip                                                                          1.14-1~exp2ubuntu1.1                          deb                         
@@ -944,7 +944,7 @@ libsframe3                                                                    2.
 libsharpyuv0                                                                  1.5.0-0.1build1                               deb                         
 libshine3                                                                     3.1.1-3build1                                 deb                         
 libshout3                                                                     2.4.6-1build3                                 deb                         
-libslang2                                                                     2.3.3-5build1                                 deb                         
+libslang2                                                                     2.3.3-5ubuntu0.1                              deb                         
 libsm6                                                                        2:1.2.6-1build1                               deb                         
 libsmartcols1                                                                 2.41.3-3ubuntu2.2                             deb                         
 libsnapd-glib-2-1                                                             1.72-0ubuntu3                                 deb                         
@@ -1104,7 +1104,7 @@ mawk                                                                          1.
 media-types                                                                   14.0.0build1                                  deb                         
 mesa-libgallium                                                               26.0.8-1ubuntu0.3                             deb                         
 mesa-vulkan-drivers                                                           26.0.8-1ubuntu0.3                             deb                         
-modrinth-app                                                                  0.23.6                                        deb                         
+modrinth-app                                                                  0.24.0                                        deb                         
 more-itertools                                                                10.3.0                                        python                      
 more-itertools                                                                10.8.0                                        python                      
 mount                                                                         2.41.3-3ubuntu2.2                             deb                         
