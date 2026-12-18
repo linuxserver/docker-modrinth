@@ -594,7 +594,7 @@ media-types                      14.0.0build1                           deb
 mesa-libgallium                  26.2.4-1ubuntu1~26.04.1                deb                        
 mesa-va-drivers                  26.2.4-1ubuntu1~26.04.1                deb                        
 mesa-vulkan-drivers              26.2.4-1ubuntu1~26.04.1                deb                        
-modrinth-app                     0.24.2                                 deb                        
+modrinth-app                     0.25.0                                 deb                        
 more-itertools                   10.3.0                                 python                     
 more-itertools                   10.8.0                                 python                     
 mount                            2.41.3-3ubuntu2.4                      deb                        
